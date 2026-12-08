@@ -45,16 +45,12 @@ I like to solve puzzles, understand how the things works and build solutions whi
 
 <table>
 <tr>
-<td width="70%">
+<td width="100%">
 
 <p align="center">
   <img src="./assets/tech-ranking.svg" alt="Most used technologies">
 </p>
 
-</td>
-
-<td width="30%">
-<img src="./assets/imgs/robot-guitar-transparent.png" width="300">
 </td>
 </tr>
 </table>
