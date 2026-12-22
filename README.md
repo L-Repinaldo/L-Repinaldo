@@ -48,7 +48,7 @@ I like to solve puzzles, understand how the things works and build solutions whi
 <td width="100%">
 
 <p align="center">
-  <img src="./assets/tech-ranking.svg" alt="Most used technologies">
+  [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=L-Repinaldo)](https://github.com/stats-organization/github-stats-extended)
 </p>
 
 </td>
