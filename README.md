@@ -20,7 +20,7 @@ class LRepinaldo:
             "Machine Learning",
             "Automation",
             "Software Engineering",
-            'System Programming",
+            "System Programming",
         ]
 
     def say_hi(self):
