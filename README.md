@@ -15,12 +15,12 @@ class LRepinaldo:
 
     def __init__(self):
         self.name = "Lucas Repinaldo"
-        self.role = "Data Science & Machine Learning"
         self.languages = ["pt_BR", "en_US"]
         self.interests = [
             "Machine Learning",
             "Automation",
-            "Software Engineering"
+            "Software Engineering",
+            'System Programming",
         ]
 
     def say_hi(self):
